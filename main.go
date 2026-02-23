@@ -12,7 +12,7 @@ var upgrader = websocket.Upgrader{
 	CheckOrigin: func(r *http.Request) bool { return true },
 }
 
-// 1. YOUR MAIN FUNCTION (The Entry Point)
+// 1. MAIN FUNCTION (The Entry Point)
 func main() {
 	// Create the Hub
 	myHub := chat.NewHub()
